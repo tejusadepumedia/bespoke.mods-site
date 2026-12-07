@@ -1,4 +1,4 @@
-import{T as e}from"./text-fonts-BZGEU9a-.js";import{a as t,c as n,d as r,f as i,g as a,h as o,i as s,l as c,m as l,n as u,o as d,p as f,r as p,s as m,t as h,u as g}from"./main-CEp15eqL.js";var _=`Copyright 2020 The Anton Project Authors (https://github.com/googlefonts/AntonFont.git)
+import{T as e}from"./text-fonts-BZGEU9a-.js";import{a as t,c as n,d as r,f as i,g as a,h as o,i as s,l as c,m as l,n as u,o as d,p as f,r as p,s as m,t as h,u as g}from"./main-mK0BGX6z.js";var _=`Copyright 2020 The Anton Project Authors (https://github.com/googlefonts/AntonFont.git)
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
 This license is copied below, and is also available with a FAQ at:
